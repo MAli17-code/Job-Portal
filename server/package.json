@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@stripe/react-stripe-js": "^5.4.1",
+    "@stripe/stripe-js": "^8.6.0",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "joi": "^18.0.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.1",
+    "nodemailer": "^7.0.12",
+    "nodemon": "^3.1.11",
+    "paypal-rest-sdk": "^1.8.1",
+    "stripe": "^20.1.0",
+    "twilio": "^5.11.1"
+  }
+}
