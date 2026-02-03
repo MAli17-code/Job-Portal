@@ -2,7 +2,7 @@
 import { useState } from "react";  // 'useState' is used to manage state in functional components
 import { useNavigate, Link } from "react-router-dom";  // 'useNavigate' is used for navigating between routes
 import axios from 'axios';  // Axios is a library for making HTTP requests
-import Navbar from "./Header";
+import Navbar from "./header";
 
 // The Login component to handle user authentication
 function Login() {
